@@ -1,0 +1,362 @@
+{
+ "nz": {
+  "name": "New Zealand (Hikurangi)",
+  "depth_class": "shallow",
+  "depth": "5-20 km",
+  "trench": "Hikurangi Trough",
+  "coords": {
+   "CKID": [
+    -39.6579,
+    177.0764
+   ],
+   "CNST": [
+    -38.488,
+    178.2111
+   ],
+   "GISB": [
+    -38.6353,
+    177.886
+   ],
+   "KOKO": [
+    -39.0161,
+    177.6678
+   ],
+   "MAHI": [
+    -39.1526,
+    177.907
+   ],
+   "PAWA": [
+    -40.0331,
+    176.8639
+   ],
+   "PORA": [
+    -40.2664,
+    176.6352
+   ]
+  },
+  "gnss": {
+   "source": "geonet",
+   "end": 2026.3384
+  }
+ },
+ "boso": {
+  "name": "Boso, Japan",
+  "depth_class": "shallow",
+  "depth": "10-20 km",
+  "trench": "Sagami Trough",
+  "split_at": 2011.189,
+  "coords": {
+   "I037": [
+    35.3331,
+    140.1468
+   ],
+   "I039": [
+    35.1437,
+    139.8436
+   ],
+   "I041": [
+    35.1659,
+    140.268
+   ],
+   "I044": [
+    35.1119,
+    140.0793
+   ],
+   "I045": [
+    35.2548,
+    139.9543
+   ],
+   "I047": [
+    34.9541,
+    139.8641
+   ],
+   "J226": [
+    35.2432,
+    140.3849
+   ],
+   "J227": [
+    35.0028,
+    139.9749
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.82
+  }
+ },
+ "ecuador": {
+  "name": "Manta / Esmeraldas, Ecuador",
+  "depth_class": "shallow",
+  "depth": "shallow (few events)",
+  "trench": "Colombia-Ecuador Trench",
+  "split_at": 2016.296,
+  "coords": {
+   "CSECW": [
+    -1.0531,
+    -80.7284
+   ],
+   "ESMRW": [
+    0.9346,
+    -79.7244
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.8528
+  }
+ },
+ "cascadia": {
+  "name": "Cascadia",
+  "depth_class": "deep",
+  "depth": "~30-40 km (ETS)",
+  "trench": "Cascadia Subduction Zone",
+  "sign": 1,
+  "coords": {
+   "ALBH": [
+    48.3898,
+    -123.4875
+   ],
+   "NANO": [
+    49.2948,
+    -124.0865
+   ],
+   "NEAH": [
+    48.2979,
+    -124.6249
+   ],
+   "PGC5": [
+    48.6485,
+    -123.4511
+   ],
+   "SC02": [
+    48.5462,
+    -123.0076
+   ],
+   "SEAT": [
+    47.654,
+    -122.3095
+   ],
+   "SEDR": [
+    48.5216,
+    -122.2238
+   ],
+   "UCLU": [
+    48.9256,
+    -125.5416
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.7351,
+   "start": {
+    "ALBH": 1994.0
+   }
+  }
+ },
+ "bungo": {
+  "name": "Bungo Channel, Japan",
+  "depth_class": "deep",
+  "depth": "25-45 km",
+  "trench": "Nankai Trough",
+  "coords": {
+   "J085": [
+    32.7557,
+    132.9664
+   ],
+   "J086": [
+    33.469,
+    132.2812
+   ],
+   "J436": [
+    33.4468,
+    132.6934
+   ],
+   "J437": [
+    32.9639,
+    132.5618
+   ],
+   "J447": [
+    33.1716,
+    132.7927
+   ],
+   "J448": [
+    32.9912,
+    132.9992
+   ],
+   "J449": [
+    32.8406,
+    132.7037
+   ],
+   "J681": [
+    33.1776,
+    132.5438
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.7351
+  }
+ },
+ "cook_inlet": {
+  "name": "Cook Inlet, Alaska",
+  "depth_class": "deep",
+  "depth": "30-60 km",
+  "trench": "Aleutian Trench",
+  "coords": {
+   "AC11S": [
+    61.8071,
+    -148.3317
+   ],
+   "AC20S": [
+    60.9292,
+    -149.3525
+   ],
+   "ATW2S": [
+    61.5978,
+    -149.1323
+   ],
+   "ZAN1S": [
+    61.2292,
+    -149.7802
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.8693
+  }
+ },
+ "guerrero": {
+  "name": "Guerrero, Mexico",
+  "depth_class": "deep",
+  "depth": "20-45 km",
+  "trench": "Middle America Trench",
+  "coords": {
+   "ACYAS": [
+    16.838,
+    -99.903
+   ],
+   "TNATS": [
+    18.1302,
+    -98.0411
+   ],
+   "TNMQS": [
+    16.7103,
+    -98.6116
+   ],
+   "ZIHUS": [
+    17.6069,
+    -101.465
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.8528
+  }
+ },
+ "oaxaca": {
+  "name": "Oaxaca, Mexico",
+  "depth_class": "deep",
+  "depth": "25-40 km",
+  "trench": "Middle America Trench",
+  "coords": {
+   "OAX2S": [
+    17.0783,
+    -96.7167
+   ],
+   "OXPES": [
+    15.8887,
+    -97.0753
+   ],
+   "TNNXS": [
+    17.4076,
+    -97.2239
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.8528
+  }
+ },
+ "nicoya": {
+  "name": "Nicoya, Costa Rica",
+  "depth_class": "shallow-weak",
+  "depth": "~10-30 km",
+  "trench": "Middle America Trench",
+  "split_at": 2012.677,
+  "coords": {
+   "BON2W": [
+    9.7645,
+    -85.2025
+   ],
+   "GRZAW": [
+    9.9155,
+    -85.6356
+   ],
+   "HUA2W": [
+    10.0177,
+    -85.3517
+   ],
+   "IND1W": [
+    9.8646,
+    -85.5022
+   ],
+   "QSECW": [
+    9.8404,
+    -85.3573
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.8528
+  }
+ },
+ "yaeyama": {
+  "name": "Yaeyama, Japan",
+  "depth_class": "deep-weak",
+  "depth": "~20-40 km",
+  "trench": "Ryukyu Trench",
+  "coords": {
+   "J500": [
+    24.4263,
+    123.792
+   ],
+   "J750": [
+    24.3389,
+    124.1726
+   ],
+   "J751S": [
+    24.0615,
+    123.7958
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.82
+  }
+ },
+ "nz_south": {
+  "name": "Kapiti / Manawatu, New Zealand",
+  "depth_class": "deep",
+  "depth": "~25-50 km",
+  "trench": "Hikurangi Trough",
+  "coords": {
+   "DNVKE": [
+    -40.2989,
+    176.1667
+   ],
+   "KAPTE": [
+    -40.8609,
+    174.9098
+   ],
+   "TAKPE": [
+    -40.0616,
+    175.9629
+   ]
+  },
+  "gnss": {
+   "source": "ngl",
+   "end": 2026.8693,
+   "offsets": true
+  }
+ }
+}
