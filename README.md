@@ -1,10 +1,13 @@
 # Physics-based filtering of slow slip
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25021601.svg)](https://doi.org/10.5281/zenodo.25021601)
+
 Code for *Isolating Predictable Subduction Dynamics from Noise using Physics-Based Filtering* (Keane, Poulet and Veveakis).
 
 A two-mode thermo-poro-mechanical model is fitted to GNSS displacement in eleven subduction margins, between transitions picked
 from the GNSS alone. The fits are used to reconstruct phase spaces, forecast displacement and test the earthquake rate during slow slip.
-The fits, phase spaces and forecasts of every station are shown on the [Slow Slip Atlas](https://vkeane29.github.io/Slow-Slip-Atlas/).
+The fits, phase spaces and forecasts of every station are shown on the [Slow Slip Atlas](https://vkeane29.github.io/Slow-Slip-Atlas/)
+([doi:10.5281/zenodo.25021611](https://doi.org/10.5281/zenodo.25021611)).
 
 ## Reproduce the paper
 

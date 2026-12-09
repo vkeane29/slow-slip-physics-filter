@@ -12,6 +12,7 @@ authors:
     given-names: Manolis
     affiliation: "Department of Civil and Environmental Engineering, Duke University"
 version: "1.0"
+doi: 10.5281/zenodo.25021601
 license: MIT
 repository-code: "https://github.com/vkeane29/slow-slip-physics-filter"
 keywords:
