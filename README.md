@@ -19,7 +19,8 @@ sh run_all.sh             # GNSS data, physics filter, forecasts
 sh run_paper_tests.sh     # every table and test in the paper
 ```
 
-The cleaned GNSS series used in the paper are archived with this code on Zenodo. NGL and GeoNet reprocess their solutions, so a
+The cleaned GNSS series, fits and forecasts used in the paper are archived on Zenodo
+([doi:10.5281/zenodo.25021733](https://doi.org/10.5281/zenodo.25021733)). NGL and GeoNet reprocess their solutions, so a
 new download differs slightly. To reproduce the published numbers, copy the archived `data/` folder into the repository and run
 `SKIP_DOWNLOAD=1 sh run_all.sh`.
 
