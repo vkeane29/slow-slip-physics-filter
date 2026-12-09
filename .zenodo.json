@@ -1,0 +1,13 @@
+{
+  "title": "Code for Isolating Predictable Subduction Dynamics from Noise using Physics-Based Filtering",
+  "upload_type": "software",
+  "description": "Two-mode thermo-poro-mechanical filter of GNSS slow slip in eleven subduction margins: transitions picked from the GNSS alone, segment fits, phase-space reconstruction, rolling forecasts, and the earthquake-rate and forecast tests of the paper.",
+  "creators": [
+    {"name": "Keane, Victoria", "affiliation": "Duke University"},
+    {"name": "Poulet, Thomas", "affiliation": "CSIRO"},
+    {"name": "Veveakis, Manolis", "affiliation": "Duke University"}
+  ],
+  "license": "MIT",
+  "keywords": ["slow slip", "GNSS", "subduction zones", "thermo-poro-mechanics", "phase space", "seismicity"],
+  "grants": [{"id": "10.13039/100000001::2042325"}, {"id": "10.13039/100000001::2332069"}]
+}

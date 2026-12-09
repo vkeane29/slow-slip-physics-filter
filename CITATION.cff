@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for Isolating Predictable Subduction Dynamics from Noise using Physics-Based Filtering"
+authors:
+  - family-names: Keane
+    given-names: Victoria
+    affiliation: "Department of Civil and Environmental Engineering, Duke University"
+  - family-names: Poulet
+    given-names: Thomas
+    affiliation: "Earth Process Models, CSIRO"
+  - family-names: Veveakis
+    given-names: Manolis
+    affiliation: "Department of Civil and Environmental Engineering, Duke University"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/vkeane29/slow-slip-physics-filter"
+keywords:
+  - slow slip
+  - GNSS
+  - subduction zones
+  - thermo-poro-mechanics
+  - phase space
+  - seismicity
