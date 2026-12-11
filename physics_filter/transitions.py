@@ -55,11 +55,20 @@ def onset(t, u, start, end):
 
 
 def transitions(t, u, frac=0.20):
-    """Transition times (release onsets), release windows (onset, trough) and the threshold X."""
+    """Transition times (release onsets), release windows (onset, trough) and the threshold X.
+
+    The onset is searched from 120 days before the release peak to the trough. In long releases the bend at the
+    bottom of the drop can win, so an onset found after half the drop is searched again up to the half-drop point."""
     drops, X = releases(t, u, frac)
+    day, y = smooth(t, u)
     onsets, windows = [], []
     for peak, trough in drops:
         t0 = onset(t, u, peak - 120 / DAYS, max(trough, peak + 60 / DAYS))
+        top, bottom = np.interp(peak, day, y), np.interp(trough, day, y)
+        during = (day >= peak) & (day <= trough)
+        half = day[during][np.argmax(y[during] <= top - 0.5 * (top - bottom))] if during.any() else trough
+        if t0 is not None and t0 > half:
+            t0 = onset(t, u, peak - 120 / DAYS, max(half, peak + 30 / DAYS))
         if t0 is not None:
             onsets.append(t0)
             windows.append((t0, trough))
