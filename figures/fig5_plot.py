@@ -14,9 +14,9 @@ import figures.style  # noqa: F401
 SHALLOW, DEEP = '#e07b00', '#2c6fbb'
 LABELS = {
     'Hikurangi, near stations': ('Hikurangi', (8, 0)),
-    'Boso, slow slip patch': ('Boso', (8, 0)),
+    'Boso, slow slip patch': ('Boso', (-8, 4)),
     'Manta': ('Manta', (8, 0)),
-    'Bungo Channel': ('Bungo Channel', (8, 0)),
+    'Bungo Channel': ('Bungo Channel', (8, -4)),
     'Yaeyama': ('Yaeyama', None),
     'Kapiti/Manawatu': ('Kapiti/Manawatu', None),
     'Cook Inlet': ('Cook Inlet', None),

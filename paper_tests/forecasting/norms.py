@@ -22,7 +22,7 @@ import pandas as pd
 from scipy.ndimage import median_filter, uniform_filter1d
 from scipy.stats import spearmanr, wilcoxon
 
-from physics_filter.series import DAYS, RESULTS
+from physics_filter.series import DAYS, RESULTS, excluded
 from paper_tests.tools import MARGINS, OUT
 
 INPUTS = {0: 'physics', 1: 'savgol', 2: 'raw'}
@@ -56,6 +56,8 @@ for path in sorted(glob.glob(f'{RESULTS}/forecasts/traj/*.npz')):
     if region in (None, 'cascadia'):
         continue
     key = name[len(region) + 1:].rsplit('_T', 1)[0]
+    if excluded(region, key):
+        continue
     z = np.load(path)
     day, U, T = z['g'], z['U'], float(z['T'])
     ok = ~np.isnan(U)

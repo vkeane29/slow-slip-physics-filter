@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 from scipy.ndimage import median_filter
 
-from physics_filter.series import DAYS, RESULTS
+from physics_filter.series import DAYS, RESULTS, excluded
 from paper_tests.tools import MARGINS, OUT
 
 LABELS = ['physics model', 'Savitzky-Golay', 'raw']
@@ -34,6 +34,8 @@ def score(paths):
         if not region:
             continue
         key = name[len(region) + 1:].rsplit('_T', 1)[0]
+        if excluded(region, key):
+            continue
         z = np.load(path)
         day, U, T = z['g'], z['U'], float(z['T'])
         ok = ~np.isnan(U)

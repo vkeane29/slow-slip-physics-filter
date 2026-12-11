@@ -14,9 +14,8 @@ SETS = {
     'nz': [('nz', 'MAHI', 2024.83), ('nz', 'CNST', 2024.83), ('nz', 'PAWA', 2024.52)],
     'nz_all': [('nz', 'CKID', 2025.19), ('nz', 'CNST', 2024.83), ('nz', 'GISB', 2024.79), ('nz', 'KOKO', 2024.88),
                ('nz', 'MAHI', 2024.83), ('nz', 'PAWA', 2024.52), ('nz', 'PORA', 2022.78)],
-    'other': [('nz_south', 'DNVKE', 2019.74), ('boso', 'I044@post', 2023.54), ('cook_inlet', 'AC11S', 2022.28),
-              ('nicoya', 'HUA2W@post', 2025.17), ('guerrero', 'TNATS', 2026.12), ('guerrero', 'TNMQS', 2026.21),
-              ('oaxaca', 'OXPES', 2017.98)],
+    'other': [('nz_south', 'TAKPE', 2014.12), ('boso', 'I041@pre', 2002.67), ('cook_inlet', 'AC11S', 2020.33),
+              ('nicoya', 'HUA2W@post', 2025.17), ('guerrero', 'TNATS', 2026.12), ('guerrero', 'TNMQS', 2026.21), ('oaxaca', 'TNNXS', 2023.19)],
     'test': [('bungo', 'J449', 2018.95), ('yaeyama', 'J750', 2025.77), ('boso', 'J227@pre', 2004.33),
              ('oaxaca', 'TNNXS', 2023.19), ('oaxaca', 'OAX2S', 2017.45)],
 }

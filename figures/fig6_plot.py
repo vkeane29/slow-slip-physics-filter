@@ -68,9 +68,11 @@ for i in range(n):
             ax.set_ylabel('mm', fontsize=8)
             key = str(d[f'{i}_key'])
             ax.text(0.02, 0.97, f"{key.split('@')[0][:4]}" + (f" ({key.split('@')[1]})" if '@' in key else ''),
-                    transform=ax.transAxes, fontsize=9, va='top', weight='bold')
+                    transform=ax.transAxes, fontsize=9, va='top', weight='bold',
+                    bbox=dict(facecolor='white', edgecolor='none', pad=1))
             if which not in ('nz', 'nz_all'):
-                ax.text(0.02, 0.84, NAME[str(d[f'{i}_region'])], transform=ax.transAxes, fontsize=7.5, va='top')
+                ax.text(0.02, 0.84, NAME[str(d[f'{i}_region'])], transform=ax.transAxes, fontsize=7.5, va='top',
+                        bbox=dict(facecolor='white', edgecolor='none', pad=1))
     y0, y1 = np.min([y[0] for y in ylim]), np.max([y[1] for y in ylim])
     pad = 0.05 * (y1 - y0)
     for ax in axes:

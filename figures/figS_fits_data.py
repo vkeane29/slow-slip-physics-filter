@@ -11,7 +11,7 @@ import pandas as pd
 
 from figures.fig4_data import ensemble
 from paper_tests.tools import MARGINS
-from physics_filter.series import RESULTS
+from physics_filter.series import RESULTS, excluded
 
 
 def cascadia():
@@ -31,7 +31,7 @@ for region, (name, _) in MARGINS.items():
     if region == 'cascadia':
         continue
     out = {}
-    paths = sorted(glob.glob(f'{RESULTS}/fits/{region}/*.npz'))
+    paths = [p for p in sorted(glob.glob(f'{RESULTS}/fits/{region}/*.npz')) if not excluded(region, os.path.basename(p)[:-4])]
     for i, path in enumerate(paths):
         fit = np.load(path)
         t, u, model = fit['t'], fit['u'], fit['model']

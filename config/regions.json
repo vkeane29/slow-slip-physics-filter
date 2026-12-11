@@ -251,7 +251,10 @@
   "gnss": {
    "source": "ngl",
    "end": 2026.8528
-  }
+  },
+  "exclude": [
+   "ZIHUS"
+  ]
  },
  "oaxaca": {
   "name": "Oaxaca, Mexico",

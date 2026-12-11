@@ -42,3 +42,10 @@ rows.append(dict(label='Cascadia, tremor', depth='deep', kind='slow', ratio=trem
 out = pd.DataFrame(rows)
 out.to_csv('figures/output/fig5_data.csv', index=False)
 print(out.to_string(index=False))
+
+ratio, p, n = first('Manta')
+manta = dict(label='Manta', depth='shallow', kind='brittle', ratio=ratio, p=p, quakes=int(n))
+one = out[~out.label.isin(['Hikurangi, slow slip patch', 'Manta, within 30 d'])]
+one = pd.concat([one.iloc[:2], pd.DataFrame([manta]), one.iloc[2:]], ignore_index=True)
+one.to_csv('figures/output/fig5_data_one_per_margin.csv', index=False)
+print(one.to_string(index=False))

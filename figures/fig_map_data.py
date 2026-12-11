@@ -14,7 +14,7 @@ NAME = {'nz': 'Hikurangi', 'nz_south': 'Kapiti/Manawatu', 'boso': 'Boso', 'bungo
 regions = json.load(open('config/regions.json'))
 rows = []
 for key, r in regions.items():
-    lat, lon = np.array(list(r['coords'].values())).T
+    lat, lon = np.array([c for s, c in r['coords'].items() if s not in r.get('exclude', [])]).T
     rows.append((key, NAME[key], lat.mean(), lon.mean(), r['depth_class'].split('-')[0], len(lat)))
 out = pd.DataFrame(rows, columns=['region', 'label', 'lat', 'lon', 'depth', 'stations'])
 out.to_csv('figures/output/fig_map_regions.csv', index=False)

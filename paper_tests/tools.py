@@ -5,7 +5,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from physics_filter.series import DATA, DAYS, RESULTS, regions
+from physics_filter.series import DATA, DAYS, RESULTS, excluded, regions
 
 CATALOGS = f'{DATA}/catalogs'
 OUT = f'{RESULTS}/paper'
@@ -33,6 +33,8 @@ def fits(region):
     for path in sorted(glob.glob(f'{RESULTS}/fits/{region}/*.npz')):
         z = np.load(path)
         key = os.path.basename(path)[:-4]
+        if excluded(region, key):
+            continue
         station = key.split('@')[0]
         out.append(dict(key=key, st=station, coords=tuple(coords[station]), t=z['t'], u=z['u'], model=z['model'],
                         phi=np.nanmean(z['phi'], 0), onsets=np.sort(z['onsets']), releases=z['releases'], r2=float(z['r2'])))

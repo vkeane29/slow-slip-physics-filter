@@ -17,7 +17,7 @@ from scipy.optimize import differential_evolution
 
 from physics_filter.fit import fit_segments
 from physics_filter.model import BOUNDS, simulate
-from physics_filter.series import DAYS, modes
+from physics_filter.series import DAYS, excluded, modes
 from paper_tests.tools import MARGINS, OUT, fits
 
 CONTROLS = f'{OUT}/controls'
@@ -73,6 +73,8 @@ def summary(kind):
     for picked_path in sorted(glob.glob(f'{CONTROLS}/{kind}/*/*_0.npz')):
         region = picked_path.split('/')[-2]
         key = os.path.basename(picked_path)[:-len('_0.npz')]
+        if excluded(region, key):
+            continue
         picked = np.load(picked_path)
         for random_path in sorted(glob.glob(picked_path[:-len('_0.npz')] + '_[1-9].npz')):
             random = np.load(random_path)

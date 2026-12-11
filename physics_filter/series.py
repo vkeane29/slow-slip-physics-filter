@@ -29,6 +29,11 @@ def thresholds():
         return json.load(f)
 
 
+def excluded(region, key):
+    """Stations left out of a region in config/regions.json ('exclude')."""
+    return key.split('@')[0] in regions()[region].get('exclude', [])
+
+
 def threshold(region):
     """Plateau fraction of a region, or 0.20 where the median interval never levels off."""
     return thresholds().get(region) or 0.20
@@ -72,6 +77,8 @@ def series(region):
     out = []
     for path in sorted(glob.glob(f'{DATA}/{region}/clean/*_clean.csv')):
         station = os.path.basename(path)[:-len('_clean.csv')]
+        if excluded(region, station):
+            continue
         t, u = load_clean(path, cfg.get('sign', -1))
         coords = tuple(cfg['coords'][station])
         t_eq = cfg.get('split_at')
