@@ -37,6 +37,7 @@ NumPy 1.21, SciPy 1.7, pandas 1.3, scikit-learn 1.0, Matplotlib 3.5 and netCDF4 
 | `physics_filter/` | the filter (Section 2) | |
 | `forecasting/` | `forecast.py`: rolling forecasts of the two latest transitions, without lookahead | `results/forecasts/` |
 | `paper_tests/` | the tests reported in the paper | `results/paper/` |
+| `figures/` | data and plot scripts of every figure | `figures/output/` |
 
 ### Physics filter
 
@@ -60,6 +61,7 @@ NumPy 1.21, SciPy 1.7, pandas 1.3, scikit-learn 1.0, Matplotlib 3.5 and netCDF4 
 | `filter/cascadia.py` | single-mode fit of Cascadia | Section 3.1, Text S3 |
 | `filter/controls.py` | fits at random transitions | Table S7, Fig. S14 |
 | `filter/fit_table.py` | fit quality at every station | Table S12 |
+| `filter/jitter.py` | fits with every transition moved by up to ±15 to ±240 days | Text S6 |
 | `seismicity/catalogs.py` | earthquake, tremor, Slab2 and plate-boundary data | |
 | `seismicity/hikurangi_earthquakes.py` | Hikurangi transitions and M5+ earthquakes | Table S6 |
 | `seismicity/rates.py` | earthquake rates during releases | Tables S8–S10 |
@@ -68,7 +70,25 @@ NumPy 1.21, SciPy 1.7, pandas 1.3, scikit-learn 1.0, Matplotlib 3.5 and netCDF4 
 | `forecasting/skill.py` | forecasts against random futures | Section 5, Table S11 |
 | `forecasting/timing.py` | timing of the drops in the forecasts | Text S8 |
 | `forecasting/factors.py` | forecast skill against record length, noise and trench distance | Text S8 |
+| `forecasting/norms.py` | forecast quality norms: amplitude, recurrence, release occurrence and timing | Section 5, Table S13 |
 | `tools.py` | margins, catalogs, declustering, release-window rates | |
+
+### Figures
+
+Each figure has a data script that saves what is plotted (`figures/output/*.npz`, `*.csv`) and a plot script that reads it.
+
+| Script | Figure |
+|---|---|
+| `fig1_data.py`, `fig1_plot.py`, `fig1_signal.py` | Fig. 1B and the inset of Fig. 1A |
+| `fig_map_data.py`, `fig_map_plot.py` | Fig. 1C (downloads Natural Earth coastlines and PB2002 plate boundaries to `data/basemap/`) |
+| `fig2_data.py`, `fig2_plot.py` | Fig. 2 |
+| `fig3_data.py`, `fig3_plot.py` | Fig. 3 |
+| `fig4_data.py`, `fig4_plot.py` | Fig. 4 |
+| `fig5_data.py`, `fig5_plot.py` | Fig. 5 |
+| `fig6_data.py`, `fig6_plot.py nz_all`, `fig6_plot.py other` | Figs. 6 and 7 |
+| `figS_fits_data.py`, `figS_fits_plot.py` | Figs. S2–S12 |
+| `figS_tests_plot.py` | Figs. S1, S13 and S14 |
+| `style.py` | shared colors and the phase space panel |
 
 ## Funding
 
